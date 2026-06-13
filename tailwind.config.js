@@ -40,3 +40,12 @@ export default {
   },
   plugins: [],
 }
+colors: {
+  primary: "#EC4899";
+  secondary: "#8B5CF6";
+  danger: "#EF4444";
+  success: "#10B981";
+  warning: "#FBBF24";
+
+  info: "#3B82F6"; // new blue color
+};
